@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/makeup"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+
+        <Spinner
+            android:id="@+id/spServiceType"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:entries="@array/service_types"
+            style="@style/StyledEditText"
+            android:layout_marginBottom="15dp"
+            android:padding="12dp"
+            android:minHeight="48dp"
+            android:hint="Услуга"
+             />
+
+
+
+        <EditText
+            android:id="@+id/city"
+            style="@style/StyledEditText"
+            android:hint="Град" />
+
+        <EditText
+            android:id="@+id/providerName"
+            style="@style/StyledEditText"
+            android:hint="Име на студио / понудувач" />
+
+        <EditText
+            android:id="@+id/appointmentDate"
+            style="@style/StyledEditText"
+            android:hint="Датум"
+            android:focusable="false" />
+
+        <LinearLayout
+            android:id="@+id/timeSlotContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/addTimeSlotButton"
+            style="@style/StyledButton"
+            android:text="Додај час" />
+
+        <EditText
+            android:id="@+id/price"
+            style="@style/StyledEditText"
+            android:hint="Цена"
+            android:inputType="numberDecimal" />
+
+        <Button
+            android:id="@+id/postAppointmentButton"
+            style="@style/StyledButton"
+            android:text="Објави термин" />
+
+    </LinearLayout>
+</ScrollView>

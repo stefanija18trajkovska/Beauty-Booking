@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Темна позадина -->
+    <solid android:color="#2C2C2C" />
+
+    <!-- Заоблени агли -->
+    <corners android:radius="12dp" />
+
+    <!-- Виолетова рамка -->
+    <stroke
+        android:width="2dp"
+        android:color="#A68BDB" />
+</shape>

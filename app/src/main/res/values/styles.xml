@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<style name="StyledEditText">
+<item name="android:layout_width">match_parent</item>
+<item name="android:layout_height">wrap_content</item>
+<item name="android:background">@drawable/rounded_input</item>
+<item name="android:textColor">#FFFFFF</item>
+<item name="android:textColorHint">#CCCCCC</item>
+<item name="android:padding">12dp</item>
+<item name="android:layout_marginBottom">16dp</item>
+</style>
+
+<style name="StyledButton">
+<item name="android:layout_width">match_parent</item>
+<item name="android:layout_height">wrap_content</item>
+<item name="android:backgroundTint">#A68BDB</item>
+<item name="android:textColor">#FFFFFF</item>
+<item name="android:padding">12dp</item>
+<item name="android:layout_marginBottom">16dp</item>
+</style>
+
+    <style name="BeautyDialog" parent="ThemeOverlay.MaterialComponents.MaterialAlertDialog">
+        <item name="backgroundTint">#121212</item>
+        <item name="titleTextColor">#7B1FA2</item>
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+
+</resources>

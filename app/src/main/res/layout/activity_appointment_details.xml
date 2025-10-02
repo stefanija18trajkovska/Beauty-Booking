@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/makeup"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <EditText
+            android:id="@+id/serviceTypeText"
+            style="@style/StyledEditText"
+            android:hint="Тип на услуга"
+            android:enabled="false" />
+
+        <EditText
+            android:id="@+id/cityText"
+            style="@style/StyledEditText"
+            android:hint="Град"
+            android:enabled="false" />
+
+        <EditText
+            android:id="@+id/providerNameText"
+            style="@style/StyledEditText"
+            android:hint="Име на студио"
+            android:enabled="false" />
+
+        <EditText
+            android:id="@+id/dateText"
+            style="@style/StyledEditText"
+            android:hint="Датум"
+            android:enabled="false" />
+
+        <EditText
+            android:id="@+id/priceText"
+            style="@style/StyledEditText"
+            android:hint="Цена"
+            android:enabled="false"
+            android:inputType="numberDecimal" />
+
+        <LinearLayout
+            android:id="@+id/timeSlotContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="24dp" />
+
+    </LinearLayout>
+</ScrollView>

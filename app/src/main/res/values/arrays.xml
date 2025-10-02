@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/values/arrays.xml -->
+<resources>
+    <string-array name="service_types">
+        <item>— Избери услуга —</item>
+        <item>Шминка</item>
+        <item>Фризура</item>
+        <item>Шминка и фризура</item>
+    </string-array>
+</resources>
